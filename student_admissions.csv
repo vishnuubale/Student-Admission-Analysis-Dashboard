@@ -1,0 +1,11 @@
+StudentID,StudentName,Course,City,AdmissionDate,Fees
+1,Amit,Python,Mumbai,2024-01-10,30000
+2,Neha,Data Analytics,Pune,2024-01-15,45000
+3,Rahul,Python,Mumbai,2024-02-05,30000
+4,Pooja,Power BI,Thane,2024-02-20,25000
+5,Sneha,Python,Navi Mumbai,2024-03-10,30000
+6,Ravi,Data Analytics,Pune,2024-03-18,45000
+7,Ankit,Java,Mumbai,2024-04-05,28000
+8,Priya,Power BI,Thane,2024-04-22,25000
+9,Karan,Python,Pune,2024-05-10,30000
+10,Meena,Java,Mumbai,2024-05-18,28000
